@@ -13,21 +13,21 @@
 
 ### 🌸 About Me
 
-🎓 MS Computer Science & Engineering @ Santa Clara University (June 2027)
-💻 Software Engineer @ Witter Coin, building a new inventory & order-management system from scratch
-🚁 Sole developer of the marketing sites for Solakair Inc.'s drone-defense and AI-vision product lines
-📜 Certified in AI for Business & Finance · Columbia Business School
+- 🎓 MS Computer Science & Engineering @ Santa Clara University (June 2027)
+- 💻 Software Engineer @ Witter Coin, building a new inventory & order-management system from scratch
+- 🚁 Sole developer of the marketing sites for Solakair Inc.'s drone-defense and AI-vision product lines
+- 📜 Certified in AI for Business & Finance · Columbia Business School
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages:** JavaScript / TypeScript, Python, Java, SQL, C, HTML, CSS
-**Frontend:** Vue 3, Pinia, React, React Native (Expo), Next.js, Vite, Tailwind CSS, Framer Motion
-**Backend:** Node.js, Express, Hono, Spring Boot, Ruby on Rails
-**Data & Cloud:** PostgreSQL, Supabase, Prisma, MySQL, SQLite, MongoDB, Airtable, Vercel, AWS, Google Cloud
-**ML & Tools:** PyTorch, NumPy, SciPy, Hugging Face Transformers, LoRA, Claude & OpenAI APIs
-**Testing & Automation:** Vitest, Jest, Selenium, Playwright
+- **Languages:** JavaScript / TypeScript, Python, Java, SQL, C, HTML, CSS
+- **Frontend:** Vue 3, Pinia, React, React Native (Expo), Next.js, Vite, Tailwind CSS, Framer Motion
+- **Backend:** Node.js, Express, Hono, Spring Boot, Ruby on Rails
+- **Data & Cloud:** PostgreSQL, Supabase, Prisma, MySQL, SQLite, MongoDB, Airtable, Vercel, AWS, Google Cloud
+- **ML & Tools:** PyTorch, NumPy, SciPy, Hugging Face Transformers, LoRA, Claude & OpenAI APIs
+- **Testing & Automation:** Vitest, Jest, Selenium, Playwright
 
 ---
 
