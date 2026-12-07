@@ -33,7 +33,7 @@
 ---
 
 ### 💼 Experience Highlights
-- 🪙 **Witter Coin** — Co-building an inventory and order-management system (Vue 3, Express 5, Supabase Postgres) to replace the company's legacy tool; shipped scan-driven intake with bulk slab scanning and driver's license scanning, and built a Python auction auto-bidder with a drift-corrected scheduler
+- 🪙 **Witter Coin** — Co-built an inventory and order-management system (Vue 3, Express 5, Supabase Postgres) to replace the company's legacy tool; shipped scan-driven intake with bulk slab scanning and driver's license scanning, and built a Python auction auto-bidder with a drift-corrected scheduler
 - 🚀 **Solakair Inc.** — Turned written product specs into two visual marketing sites (React, Vite, Tailwind, Framer Motion) with deep-link routing, lead-capture forms, and accessible motion design
 - 🎵 **EduTechnologic** — Redesigned the SwishCraft music label site in React, built a Spring Boot REST API for releases, artists and events, and automated a newsletter with AWS EventBridge
 
